@@ -1,4 +1,4 @@
-package com.example.todo.api.resource;
+package com.example.todo.api.resource; 
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
